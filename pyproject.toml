@@ -1,0 +1,14 @@
+[project]
+name = "sqlmodel-pgvector"
+version = "0.1.0"
+description = "Example for SQLModel and pgvector"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.0.5",
+    "langchain-huggingface>=1.0.1",
+    "pgvector>=0.4.1",
+    "psycopg[binary]>=3.2.12",
+    "sentence-transformers>=5.1.2",
+    "sqlmodel>=0.0.27",
+]
